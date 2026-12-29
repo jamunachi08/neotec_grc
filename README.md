@@ -1,5 +1,6 @@
 # Neotec GRC
-Support: info@neotec.ai. Built for Frappe / ERPNext v15.
+Support: info@neotec.ai. Built for Frappe / ERPNext v15 and v16 (not yet tested on a live site).
+Frappe Cloud: push the contents of this folder to the root of a GitHub repo, then add that repo to your bench.
 
 ## Install
     cd ~/frappe-bench
