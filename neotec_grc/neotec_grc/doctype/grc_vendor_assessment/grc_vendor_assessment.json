@@ -1,0 +1,146 @@
+{
+ "doctype": "DocType",
+ "name": "GRC Vendor Assessment",
+ "module": "Neotec GRC",
+ "custom": 0,
+ "engine": "InnoDB",
+ "creation": "2026-12-29 00:00:00",
+ "modified": "2026-12-29 00:00:00",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "track_changes": 1,
+ "fields": [
+  {
+   "fieldname": "vendor_name",
+   "fieldtype": "Data",
+   "label": "Vendor Name",
+   "reqd": 1,
+   "read_only": 0,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "assessment_date",
+   "fieldtype": "Date",
+   "label": "Assessment Date",
+   "reqd": 0,
+   "read_only": 0,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "rating",
+   "fieldtype": "Select",
+   "label": "Rating",
+   "reqd": 0,
+   "read_only": 0,
+   "options": "Low\nMedium\nHigh\nCritical",
+   "default": "Low",
+   "in_standard_filter": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "decision",
+   "fieldtype": "Select",
+   "label": "Decision",
+   "reqd": 0,
+   "read_only": 0,
+   "options": "Pending\nApproved\nConditional\nRejected",
+   "default": "Pending",
+   "in_standard_filter": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "framework",
+   "fieldtype": "Select",
+   "label": "Framework",
+   "reqd": 0,
+   "read_only": 0,
+   "options": "Third Party Risk\nEUDR\nCSDDD\nCBAM",
+   "default": "Third Party Risk",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "country",
+   "fieldtype": "Data",
+   "label": "Country",
+   "reqd": 0,
+   "read_only": 0
+  },
+  {
+   "fieldname": "commodity",
+   "fieldtype": "Data",
+   "label": "Commodity",
+   "reqd": 0,
+   "read_only": 0
+  },
+  {
+   "fieldname": "next_review",
+   "fieldtype": "Date",
+   "label": "Next Review",
+   "reqd": 0,
+   "read_only": 0
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes",
+   "reqd": 0,
+   "read_only": 0
+  },
+  {
+   "fieldname": "evidence",
+   "fieldtype": "Link",
+   "label": "Evidence",
+   "reqd": 0,
+   "read_only": 0,
+   "options": "GRC Evidence"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "write": 1,
+   "create": 1,
+   "email": 1,
+   "share": 1,
+   "delete": 1
+  },
+  {
+   "role": "GRC Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "write": 1,
+   "create": 1,
+   "email": 1,
+   "share": 1,
+   "delete": 1
+  },
+  {
+   "role": "GRC Officer",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "write": 1,
+   "create": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "GRC Auditor",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1
+  }
+ ],
+ "autoname": "format:VRA-{####}",
+ "title_field": "vendor_name",
+ "show_title_field_in_link": 1,
+ "search_fields": "vendor_name"
+}

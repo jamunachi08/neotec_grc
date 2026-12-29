@@ -1,0 +1,204 @@
+{
+ "doctype": "DocType",
+ "name": "GRC Risk",
+ "module": "Neotec GRC",
+ "custom": 0,
+ "engine": "InnoDB",
+ "creation": "2026-12-29 00:00:00",
+ "modified": "2026-12-29 00:00:00",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "track_changes": 1,
+ "fields": [
+  {
+   "fieldname": "risk_title",
+   "fieldtype": "Data",
+   "label": "Risk Title",
+   "reqd": 1,
+   "read_only": 0,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "risk_owner",
+   "fieldtype": "User",
+   "label": "Risk Owner",
+   "reqd": 1,
+   "read_only": 0,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "reqd": 0,
+   "read_only": 0,
+   "options": "Open\nMonitoring\nAccepted\nClosed",
+   "default": "Open",
+   "in_standard_filter": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "residual_band",
+   "fieldtype": "Select",
+   "label": "Residual Band",
+   "reqd": 0,
+   "read_only": 1,
+   "options": "Low\nMedium\nHigh\nCritical",
+   "default": "Low",
+   "in_standard_filter": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "reqd": 0,
+   "read_only": 0,
+   "options": "Strategic\nFinancial\nOperational\nCompliance\nCybersecurity\nPrivacy\nThird Party\nAI\nESG\nPeople",
+   "default": "Strategic",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "grc_module",
+   "fieldtype": "Link",
+   "label": "Grc Module",
+   "reqd": 0,
+   "read_only": 0,
+   "options": "GRC Module"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description",
+   "reqd": 0,
+   "read_only": 0
+  },
+  {
+   "fieldname": "inherent_likelihood",
+   "fieldtype": "Select",
+   "label": "Inherent Likelihood",
+   "reqd": 1,
+   "read_only": 0,
+   "options": "1\n2\n3\n4\n5",
+   "default": "1",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "inherent_impact",
+   "fieldtype": "Select",
+   "label": "Inherent Impact",
+   "reqd": 1,
+   "read_only": 0,
+   "options": "1\n2\n3\n4\n5",
+   "default": "1",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "inherent_score",
+   "fieldtype": "Int",
+   "label": "Inherent Score",
+   "reqd": 0,
+   "read_only": 1
+  },
+  {
+   "fieldname": "residual_likelihood",
+   "fieldtype": "Select",
+   "label": "Residual Likelihood",
+   "reqd": 1,
+   "read_only": 0,
+   "options": "1\n2\n3\n4\n5",
+   "default": "1",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "residual_impact",
+   "fieldtype": "Select",
+   "label": "Residual Impact",
+   "reqd": 1,
+   "read_only": 0,
+   "options": "1\n2\n3\n4\n5",
+   "default": "1",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "residual_score",
+   "fieldtype": "Int",
+   "label": "Residual Score",
+   "reqd": 0,
+   "read_only": 1
+  },
+  {
+   "fieldname": "response",
+   "fieldtype": "Select",
+   "label": "Response",
+   "reqd": 0,
+   "read_only": 0,
+   "options": "Reduce\nAccept\nTransfer\nAvoid",
+   "default": "Reduce",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "next_review",
+   "fieldtype": "Date",
+   "label": "Next Review",
+   "reqd": 0,
+   "read_only": 0
+  },
+  {
+   "fieldname": "controls",
+   "fieldtype": "Table",
+   "label": "Controls",
+   "reqd": 0,
+   "read_only": 0,
+   "options": "GRC Risk Control"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "write": 1,
+   "create": 1,
+   "email": 1,
+   "share": 1,
+   "delete": 1
+  },
+  {
+   "role": "GRC Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "write": 1,
+   "create": 1,
+   "email": 1,
+   "share": 1,
+   "delete": 1
+  },
+  {
+   "role": "GRC Officer",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "write": 1,
+   "create": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "GRC Auditor",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1
+  }
+ ],
+ "autoname": "format:RISK-{####}",
+ "title_field": "risk_title",
+ "show_title_field_in_link": 1,
+ "search_fields": "risk_title"
+}

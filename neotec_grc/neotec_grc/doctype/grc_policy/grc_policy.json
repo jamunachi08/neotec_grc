@@ -1,0 +1,132 @@
+{
+ "doctype": "DocType",
+ "name": "GRC Policy",
+ "module": "Neotec GRC",
+ "custom": 0,
+ "engine": "InnoDB",
+ "creation": "2026-12-29 00:00:00",
+ "modified": "2026-12-29 00:00:00",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "track_changes": 1,
+ "fields": [
+  {
+   "fieldname": "policy_title",
+   "fieldtype": "Data",
+   "label": "Policy Title",
+   "reqd": 1,
+   "read_only": 0,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "policy_owner",
+   "fieldtype": "User",
+   "label": "Policy Owner",
+   "reqd": 0,
+   "read_only": 0,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "reqd": 0,
+   "read_only": 0,
+   "options": "Draft\nIn Review\nApproved\nRetired",
+   "default": "Draft",
+   "in_standard_filter": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "next_review",
+   "fieldtype": "Date",
+   "label": "Next Review",
+   "reqd": 0,
+   "read_only": 0,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "version",
+   "fieldtype": "Data",
+   "label": "Version",
+   "reqd": 0,
+   "read_only": 0
+  },
+  {
+   "fieldname": "approver",
+   "fieldtype": "User",
+   "label": "Approver",
+   "reqd": 0,
+   "read_only": 0
+  },
+  {
+   "fieldname": "approval_date",
+   "fieldtype": "Date",
+   "label": "Approval Date",
+   "reqd": 0,
+   "read_only": 1
+  },
+  {
+   "fieldname": "content",
+   "fieldtype": "Text Editor",
+   "label": "Content",
+   "reqd": 0,
+   "read_only": 0
+  },
+  {
+   "fieldname": "document",
+   "fieldtype": "Attach",
+   "label": "Document",
+   "reqd": 0,
+   "read_only": 0
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "write": 1,
+   "create": 1,
+   "email": 1,
+   "share": 1,
+   "delete": 1
+  },
+  {
+   "role": "GRC Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "write": 1,
+   "create": 1,
+   "email": 1,
+   "share": 1,
+   "delete": 1
+  },
+  {
+   "role": "GRC Officer",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "write": 1,
+   "create": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "GRC Auditor",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1
+  }
+ ],
+ "autoname": "format:POL-{###}",
+ "title_field": "policy_title",
+ "show_title_field_in_link": 1,
+ "search_fields": "policy_title"
+}

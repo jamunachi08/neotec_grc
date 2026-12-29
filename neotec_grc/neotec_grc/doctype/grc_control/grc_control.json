@@ -1,0 +1,132 @@
+{
+ "doctype": "DocType",
+ "name": "GRC Control",
+ "module": "Neotec GRC",
+ "custom": 0,
+ "engine": "InnoDB",
+ "creation": "2026-12-29 00:00:00",
+ "modified": "2026-12-29 00:00:00",
+ "owner": "Administrator",
+ "modified_by": "Administrator",
+ "track_changes": 1,
+ "fields": [
+  {
+   "fieldname": "control_objective",
+   "fieldtype": "Data",
+   "label": "Control Objective",
+   "reqd": 1,
+   "read_only": 0,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "control_owner",
+   "fieldtype": "User",
+   "label": "Control Owner",
+   "reqd": 1,
+   "read_only": 0,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "reqd": 0,
+   "read_only": 0,
+   "options": "Not Tested\nEffective\nPartially Effective\nIneffective",
+   "default": "Not Tested",
+   "in_standard_filter": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "key_control",
+   "fieldtype": "Check",
+   "label": "Key Control",
+   "reqd": 0,
+   "read_only": 0,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "nature",
+   "fieldtype": "Select",
+   "label": "Nature",
+   "reqd": 0,
+   "read_only": 0,
+   "options": "Preventive\nDetective\nCorrective",
+   "default": "Preventive",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "frequency",
+   "fieldtype": "Select",
+   "label": "Frequency",
+   "reqd": 0,
+   "read_only": 0,
+   "options": "Monthly\nQuarterly\nAnnual\nContinuous",
+   "default": "Monthly",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "next_test_due",
+   "fieldtype": "Date",
+   "label": "Next Test Due",
+   "reqd": 0,
+   "read_only": 0
+  },
+  {
+   "fieldname": "grc_module",
+   "fieldtype": "Link",
+   "label": "Grc Module",
+   "reqd": 0,
+   "read_only": 0,
+   "options": "GRC Module"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "write": 1,
+   "create": 1,
+   "email": 1,
+   "share": 1,
+   "delete": 1
+  },
+  {
+   "role": "GRC Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "write": 1,
+   "create": 1,
+   "email": 1,
+   "share": 1,
+   "delete": 1
+  },
+  {
+   "role": "GRC Officer",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "write": 1,
+   "create": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "GRC Auditor",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1
+  }
+ ],
+ "autoname": "format:CTL-{####}",
+ "title_field": "control_objective",
+ "show_title_field_in_link": 1,
+ "search_fields": "control_objective"
+}

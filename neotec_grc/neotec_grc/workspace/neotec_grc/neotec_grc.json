@@ -1,0 +1,161 @@
+{
+ "doctype": "Workspace",
+ "name": "Neotec GRC",
+ "label": "Neotec GRC",
+ "title": "Neotec GRC",
+ "module": "Neotec GRC",
+ "public": 1,
+ "icon": "shield",
+ "creation": "2026-12-29 00:00:00",
+ "modified": "2026-12-29 00:00:00",
+ "content": "[{\"id\": \"n0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Risks\", \"col\": 4}}, {\"id\": \"n1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"High and Critical Risks\", \"col\": 4}}, {\"id\": \"n2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Findings\", \"col\": 4}}, {\"id\": \"n3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Actions\", \"col\": 4}}, {\"id\": \"n4\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Incidents\", \"col\": 4}}, {\"id\": \"c0\", \"type\": \"card\", \"data\": {\"card_name\": \"Risk and Control\", \"col\": 4}}, {\"id\": \"c1\", \"type\": \"card\", \"data\": {\"card_name\": \"Compliance and Audit\", \"col\": 4}}, {\"id\": \"c2\", \"type\": \"card\", \"data\": {\"card_name\": \"Cyber, AI and Privacy\", \"col\": 4}}, {\"id\": \"c3\", \"type\": \"card\", \"data\": {\"card_name\": \"Third Party and Setup\", \"col\": 4}}]",
+ "links": [
+  {
+   "type": "Card Break",
+   "label": "Risk and Control"
+  },
+  {
+   "type": "Link",
+   "label": "Risk",
+   "link_type": "DocType",
+   "link_to": "GRC Risk"
+  },
+  {
+   "type": "Link",
+   "label": "Control",
+   "link_type": "DocType",
+   "link_to": "GRC Control"
+  },
+  {
+   "type": "Link",
+   "label": "Control Test",
+   "link_type": "DocType",
+   "link_to": "GRC Control Test"
+  },
+  {
+   "type": "Link",
+   "label": "Decision",
+   "link_type": "DocType",
+   "link_to": "GRC Decision"
+  },
+  {
+   "type": "Link",
+   "label": "Risk Heatmap",
+   "link_type": "Report",
+   "link_to": "GRC Risk Heatmap",
+   "is_query_report": 1
+  },
+  {
+   "type": "Card Break",
+   "label": "Compliance and Audit"
+  },
+  {
+   "type": "Link",
+   "label": "Obligation",
+   "link_type": "DocType",
+   "link_to": "GRC Obligation"
+  },
+  {
+   "type": "Link",
+   "label": "Audit",
+   "link_type": "DocType",
+   "link_to": "GRC Audit"
+  },
+  {
+   "type": "Link",
+   "label": "Finding",
+   "link_type": "DocType",
+   "link_to": "GRC Finding"
+  },
+  {
+   "type": "Link",
+   "label": "Action",
+   "link_type": "DocType",
+   "link_to": "GRC Action"
+  },
+  {
+   "type": "Link",
+   "label": "Policy",
+   "link_type": "DocType",
+   "link_to": "GRC Policy"
+  },
+  {
+   "type": "Link",
+   "label": "Evidence",
+   "link_type": "DocType",
+   "link_to": "GRC Evidence"
+  },
+  {
+   "type": "Card Break",
+   "label": "Cyber, AI and Privacy"
+  },
+  {
+   "type": "Link",
+   "label": "Incident",
+   "link_type": "DocType",
+   "link_to": "GRC Incident"
+  },
+  {
+   "type": "Link",
+   "label": "AI System",
+   "link_type": "DocType",
+   "link_to": "GRC AI System"
+  },
+  {
+   "type": "Link",
+   "label": "Processing Activity",
+   "link_type": "DocType",
+   "link_to": "GRC Processing Activity"
+  },
+  {
+   "type": "Link",
+   "label": "Data Request",
+   "link_type": "DocType",
+   "link_to": "GRC Data Request"
+  },
+  {
+   "type": "Card Break",
+   "label": "Third Party and Setup"
+  },
+  {
+   "type": "Link",
+   "label": "Vendor Assessment",
+   "link_type": "DocType",
+   "link_to": "GRC Vendor Assessment"
+  },
+  {
+   "type": "Link",
+   "label": "Module",
+   "link_type": "DocType",
+   "link_to": "GRC Module"
+  },
+  {
+   "type": "Link",
+   "label": "Settings",
+   "link_type": "DocType",
+   "link_to": "GRC Settings"
+  }
+ ],
+ "number_cards": [
+  {
+   "number_card_name": "Open Risks",
+   "label": "Open Risks"
+  },
+  {
+   "number_card_name": "High and Critical Risks",
+   "label": "High and Critical Risks"
+  },
+  {
+   "number_card_name": "Open Findings",
+   "label": "Open Findings"
+  },
+  {
+   "number_card_name": "Open Actions",
+   "label": "Open Actions"
+  },
+  {
+   "number_card_name": "Open Incidents",
+   "label": "Open Incidents"
+  }
+ ]
+}

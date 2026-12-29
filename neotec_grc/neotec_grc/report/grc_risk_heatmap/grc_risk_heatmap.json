@@ -1,0 +1,25 @@
+{
+ "doctype": "Report",
+ "name": "GRC Risk Heatmap",
+ "report_name": "GRC Risk Heatmap",
+ "module": "Neotec GRC",
+ "ref_doctype": "GRC Risk",
+ "report_type": "Script Report",
+ "is_standard": "Yes",
+ "creation": "2026-12-29 00:00:00",
+ "modified": "2026-12-29 00:00:00",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "GRC Manager"
+  },
+  {
+   "role": "GRC Officer"
+  },
+  {
+   "role": "GRC Auditor"
+  }
+ ]
+}

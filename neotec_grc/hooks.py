@@ -1,0 +1,11 @@
+app_name = "neotec_grc"
+app_title = "Neotec GRC"
+app_publisher = "Neotec"
+app_description = "Governance, Risk and Compliance for Frappe and ERPNext"
+app_email = "info@neotec.ai"
+app_license = "Proprietary"
+app_logo_url = "/assets/neotec_grc/images/logo.svg"
+add_to_apps_screen = [{"name": app_name, "logo": app_logo_url, "title": app_title, "route": "/app/neotec-grc"}]
+before_install = "neotec_grc.install.before_install"
+after_install = "neotec_grc.install.after_install"
+scheduler_events = {"daily": ["neotec_grc.tasks.daily"]}
