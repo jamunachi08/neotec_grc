@@ -1,0 +1,22 @@
+{
+ "doctype": "Page",
+ "name": "grc-cockpit",
+ "page_name": "grc-cockpit",
+ "title": "GRC Cockpit",
+ "module": "Neotec GRC",
+ "standard": "Yes",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "GRC Manager"
+  },
+  {
+   "role": "GRC Officer"
+  },
+  {
+   "role": "GRC Auditor"
+  }
+ ]
+}

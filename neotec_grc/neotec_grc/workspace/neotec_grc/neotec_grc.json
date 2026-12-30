@@ -7,9 +7,25 @@
  "public": 1,
  "icon": "shield",
  "creation": "2026-12-29 00:00:00",
- "modified": "2026-12-29 00:00:00",
- "content": "[{\"id\": \"n0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Risks\", \"col\": 4}}, {\"id\": \"n1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"High and Critical Risks\", \"col\": 4}}, {\"id\": \"n2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Findings\", \"col\": 4}}, {\"id\": \"n3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Actions\", \"col\": 4}}, {\"id\": \"n4\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Incidents\", \"col\": 4}}, {\"id\": \"c0\", \"type\": \"card\", \"data\": {\"card_name\": \"Risk and Control\", \"col\": 4}}, {\"id\": \"c1\", \"type\": \"card\", \"data\": {\"card_name\": \"Compliance and Audit\", \"col\": 4}}, {\"id\": \"c2\", \"type\": \"card\", \"data\": {\"card_name\": \"Cyber, AI and Privacy\", \"col\": 4}}, {\"id\": \"c3\", \"type\": \"card\", \"data\": {\"card_name\": \"Third Party and Setup\", \"col\": 4}}]",
+ "modified": "2026-12-30 00:00:00",
+ "content": "[{\"id\": \"n0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Risks\", \"col\": 4}}, {\"id\": \"n1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"High and Critical Risks\", \"col\": 4}}, {\"id\": \"n2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Findings\", \"col\": 4}}, {\"id\": \"n3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Actions\", \"col\": 4}}, {\"id\": \"n4\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Incidents\", \"col\": 4}}, {\"id\": \"c0\", \"type\": \"card\", \"data\": {\"card_name\": \"Risk and Control\", \"col\": 4}}, {\"id\": \"c1\", \"type\": \"card\", \"data\": {\"card_name\": \"Compliance and Audit\", \"col\": 4}}, {\"id\": \"c2\", \"type\": \"card\", \"data\": {\"card_name\": \"Cyber, AI and Privacy\", \"col\": 4}}, {\"id\": \"c3\", \"type\": \"card\", \"data\": {\"card_name\": \"Third Party and Setup\", \"col\": 4}}, {\"id\": \"ov\", \"type\": \"card\", \"data\": {\"card_name\": \"Overview\", \"col\": 4}}]",
  "links": [
+  {
+   "type": "Card Break",
+   "label": "Overview"
+  },
+  {
+   "type": "Link",
+   "label": "GRC Cockpit",
+   "link_type": "Page",
+   "link_to": "grc-cockpit"
+  },
+  {
+   "type": "Link",
+   "label": "GRC Process Map",
+   "link_type": "Page",
+   "link_to": "grc-process-map"
+  },
   {
    "type": "Card Break",
    "label": "Risk and Control"

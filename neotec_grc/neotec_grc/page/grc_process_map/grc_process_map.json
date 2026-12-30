@@ -1,0 +1,22 @@
+{
+ "doctype": "Page",
+ "name": "grc-process-map",
+ "page_name": "grc-process-map",
+ "title": "GRC Process Map",
+ "module": "Neotec GRC",
+ "standard": "Yes",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "GRC Manager"
+  },
+  {
+   "role": "GRC Officer"
+  },
+  {
+   "role": "GRC Auditor"
+  }
+ ]
+}

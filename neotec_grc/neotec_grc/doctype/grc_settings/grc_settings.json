@@ -5,7 +5,7 @@
  "custom": 0,
  "engine": "InnoDB",
  "creation": "2026-12-29 00:00:00",
- "modified": "2026-12-29 00:00:00",
+ "modified": "2026-12-30 12:00:00",
  "owner": "Administrator",
  "modified_by": "Administrator",
  "track_changes": 1,
@@ -45,8 +45,7 @@
    "write": 1,
    "create": 1,
    "email": 1,
-   "share": 1,
-   "delete": 1
+   "share": 1
   },
   {
    "role": "GRC Manager",
@@ -56,26 +55,19 @@
    "print": 1,
    "write": 1,
    "create": 1,
-   "email": 1,
-   "share": 1,
-   "delete": 1
+   "email": 1
   },
   {
    "role": "GRC Officer",
    "read": 1,
    "report": 1,
-   "export": 1,
    "print": 1,
-   "write": 1,
-   "create": 1,
-   "email": 1,
-   "share": 1
+   "email": 1
   },
   {
    "role": "GRC Auditor",
    "read": 1,
    "report": 1,
-   "export": 1,
    "print": 1
   }
  ],
